@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>제7회 동남유치원 졸업식 초대장</title>
+<meta name="description" content="2026년 12월 30일(수) 오전 10시, 동남유치원 어울림터(4층)에서 열리는 졸업식에 초대합니다.">
+<meta name="theme-color" content="#FFFDF6">
+
+<!-- 카카오톡 공유 미리보기 (OG) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="제7회 동남유치원 졸업식에 초대합니다">
+<meta property="og:description" content="2026년 12월 30일(수) 오전 10시 · 동남유치원 어울림터(4층)">
+<meta property="og:image" content="https://여기에-배포주소/og-image.jpg"><!-- 교체: 가로 800×400 이상 권장 -->
+<meta property="og:url" content="https://여기에-배포주소/">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#FFFDF6;
+    --pine:#2F5D50;
+    --red:#E86A4F;
+    --yellow:#F2B95C;
+    --sky:#7FA8C9;
+    --ink:#2B3A35;
+    --soft:#6B7A74;
+    --line:#E6DFCB;
+    --card:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Gowun Dodum','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+    word-break:keep-all;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:460px;margin:0 auto;padding:0 20px;position:relative}
+  h1,h2,.hand{font-family:'Gaegu','Gowun Dodum',cursive;font-weight:700}
+
+  /* ---------- 가랜드 ---------- */
+  .garland{max-width:460px;margin:0 auto;line-height:0}
+  .garland svg{width:100%;height:auto;display:block;overflow:visible}
+  .flag{animation:sway 3.6s ease-in-out infinite;transform-box:view-box}
+  .flag:nth-of-type(2n){animation-duration:4.2s;animation-delay:-1.1s}
+  .flag:nth-of-type(3n){animation-duration:3.1s;animation-delay:-2s}
+  @keyframes sway{
+    0%,100%{transform:rotate(-5deg)}
+    50%{transform:rotate(5deg)}
+  }
+
+  /* ---------- 히어로 ---------- */
+  .hero{
+    position:relative;
+    text-align:center;
+    padding:26px 0 54px;
+    overflow:hidden;
+  }
+  .confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+  .confetti i{
+    position:absolute;top:-24px;display:block;opacity:.75;
+    animation:fall linear infinite;
+  }
+  @keyframes fall{
+    0%{transform:translate3d(0,-20px,0) rotate(0deg)}
+    100%{transform:translate3d(var(--dx,20px),520px,0) rotate(var(--rot,360deg))}
+  }
+  .badge{
+    display:inline-block;
+    background:var(--red);color:#fff;
+    font-size:20px;padding:2px 22px 4px;
+    border-radius:999px;
+    transform:rotate(-2deg);
+    box-shadow:0 3px 0 rgba(0,0,0,.08);
+    letter-spacing:.06em;
+  }
+  .cap{width:64px;height:auto;margin:14px auto 0;display:block}
+  .hero h1{
+    font-size:clamp(40px,12vw,52px);
+    line-height:1.12;
+    color:var(--pine);
+    margin-top:6px;
+  }
+  .hero h1 span{display:block}
+  .hero h1 .num{color:var(--red)}
+  .date-hl{
+    margin:22px auto 0;
+    display:inline-block;
+    position:relative;
+    padding:4px 10px;
+  }
+  .date-hl .d{
+    font-family:'Gaegu',cursive;font-weight:700;
+    font-size:clamp(28px,8.4vw,34px);
+    color:var(--ink);
+    position:relative;z-index:1;
+  }
+  .date-hl::after{
+    content:"";position:absolute;left:0;right:0;bottom:6px;height:16px;
+    background:var(--yellow);opacity:.75;border-radius:6px;transform:rotate(-1deg);
+  }
+  .date-time{
+    font-family:'Gaegu',cursive;font-weight:700;font-size:26px;color:var(--pine);margin-top:4px;
+  }
+
+  /* ---------- 공통 섹션 ---------- */
+  section{padding:26px 0}
+  .sec-title{
+    font-size:30px;color:var(--pine);
+    text-align:center;margin-bottom:16px;
+    position:relative;display:block;
+  }
+  .sec-title::after{
+    content:"";display:block;width:44px;height:6px;border-radius:6px;
+    margin:4px auto 0;background:var(--sky);
+  }
+  .card{
+    background:var(--card);
+    border:2px dashed var(--line);
+    border-radius:22px;
+    padding:22px 20px;
+    box-shadow:0 6px 0 rgba(47,93,80,.05);
+  }
+
+  /* ---------- 모시는 글 ---------- */
+  .letter{text-align:center}
+  .letter p{margin:0 0 .9em;font-size:16.5px}
+  .letter .sign{margin:1.1em 0 0;color:var(--pine);font-family:'Gaegu',cursive;font-weight:700;font-size:22px}
+
+  /* ---------- 일시·장소 ---------- */
+  .info-list{display:grid;gap:12px}
+  .info{
+    display:flex;align-items:center;gap:14px;
+    background:var(--card);
+    border-radius:18px;
+    padding:14px 16px;
+    border:2px solid var(--line);
+  }
+  .info .ico{
+    flex:0 0 46px;height:46px;border-radius:14px;
+    display:grid;place-items:center;color:#fff;
+  }
+  .info:nth-child(1) .ico{background:var(--red)}
+  .info:nth-child(2) .ico{background:var(--yellow)}
+  .info:nth-child(3) .ico{background:var(--sky)}
+  .info .ico svg{width:26px;height:26px}
+  .info small{display:block;color:var(--soft);font-size:13px;line-height:1.2;margin-bottom:2px}
+  .info b{font-size:18px;font-weight:400;color:var(--ink);line-height:1.4;display:block}
+
+  /* ---------- 타임라인 ---------- */
+  .timeline{list-style:none;position:relative;padding-left:0;margin:6px 4px 0}
+  .timeline::before{
+    content:"";position:absolute;left:19px;top:16px;bottom:16px;width:3px;
+    background:repeating-linear-gradient(to bottom,var(--pine) 0 8px,transparent 8px 14px);
+    opacity:.45;
+  }
+  .timeline li{position:relative;padding:0 0 22px 56px;min-height:44px}
+  .timeline li:last-child{padding-bottom:0}
+  .timeline .step{
+    position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;
+    display:grid;place-items:center;
+    font-family:'Gaegu',cursive;font-weight:700;font-size:22px;color:#fff;
+    box-shadow:0 0 0 5px var(--paper);
+  }
+  .timeline li:nth-child(1) .step{background:var(--red)}
+  .timeline li:nth-child(2) .step{background:var(--yellow);color:var(--ink)}
+  .timeline li:nth-child(3) .step{background:var(--sky)}
+  .timeline li:nth-child(4) .step{background:var(--pine)}
+  .timeline h3{font-weight:400;font-size:19px;line-height:1.35;padding-top:7px;color:var(--ink)}
+  .timeline p{font-size:14.5px;color:var(--soft);margin-top:2px;line-height:1.55}
+
+  /* ---------- 오시는 길 ---------- */
+  .way{list-style:none;counter-reset:w;margin:0 0 4px}
+  .way li{
+    counter-increment:w;position:relative;
+    padding:6px 0 6px 38px;font-size:16px;
+  }
+  .way li::before{
+    content:counter(w);position:absolute;left:0;top:7px;
+    width:26px;height:26px;border-radius:50%;
+    background:var(--pine);color:#fff;font-size:14px;
+    display:grid;place-items:center;font-family:'Gaegu',cursive;font-weight:700;
+  }
+  .tip{
+    margin-top:14px;
+    background:#FFF3DC;
+    border:2px solid var(--yellow);
+    border-radius:18px;
+    padding:14px 16px 14px 16px;
+  }
+  .tip strong{
+    display:flex;align-items:center;gap:8px;
+    font-family:'Gaegu',cursive;font-size:22px;color:var(--red);line-height:1.2;margin-bottom:6px;
+  }
+  .tip ul{list-style:none}
+  .tip li{position:relative;padding-left:16px;font-size:15.5px;line-height:1.6}
+  .tip li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--red)}
+  .tip li b{font-weight:400;background:linear-gradient(transparent 62%,rgba(232,106,79,.28) 62%)}
+  .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    text-decoration:none;
+    padding:14px 10px;border-radius:16px;
+    font-family:inherit;font-size:16.5px;
+    min-height:52px;
+    transition:transform .15s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:scale(.97)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-green{background:var(--pine);color:#fff}
+  .btn-line{background:#fff;color:var(--pine);border:2px solid var(--pine)}
+  .btn-red{background:var(--red);color:#fff;grid-column:1/-1;font-size:18px;min-height:58px;box-shadow:0 5px 0 rgba(0,0,0,.1)}
+
+  /* ---------- 마무리 ---------- */
+  .closing{text-align:center;padding-bottom:20px}
+  .closing p{margin-bottom:.8em;font-size:16.5px}
+  .closing .thanks{font-family:'Gaegu',cursive;font-weight:700;font-size:30px;color:var(--pine);margin-bottom:.4em}
+  .tel-note{font-size:14px;color:var(--soft);margin:12px 0 0}
+  footer{
+    text-align:center;color:var(--soft);font-size:13px;
+    padding:18px 0 calc(30px + env(safe-area-inset-bottom));
+  }
+  footer .hand{font-size:20px;color:var(--pine);display:block}
+
+  /* ---------- 스크롤 등장 ---------- */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  .js .timeline li.reveal{transition-delay:calc(var(--i,0) * 90ms)}
+
+  /* ---------- 모션 최소화 ---------- */
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .confetti{display:none}
+    .js .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+
+<!-- 색지 가랜드 -->
+<div class="garland" aria-hidden="true">
+  <svg viewBox="0 0 460 80" xmlns="http://www.w3.org/2000/svg">
+    <path d="M-5 6 Q115 46 230 26 T465 6" fill="none" stroke="#2F5D50" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>
+    <g class="flag" style="transform-origin:55px 22px"><polygon points="41,22 69,22 55,58" fill="#E86A4F"/></g>
+    <g class="flag" style="transform-origin:114px 31px"><polygon points="100,31 128,31 114,67" fill="#F2B95C"/></g>
+    <g class="flag" style="transform-origin:172px 32px"><polygon points="158,32 186,32 172,68" fill="#7FA8C9"/></g>
+    <g class="flag" style="transform-origin:230px 26px"><polygon points="216,26 244,26 230,62" fill="#2F5D50"/></g>
+    <g class="flag" style="transform-origin:288px 17px"><polygon points="274,17 302,17 288,53" fill="#E86A4F"/></g>
+    <g class="flag" style="transform-origin:346px 11px"><polygon points="332,11 360,11 346,47" fill="#F2B95C"/></g>
+    <g class="flag" style="transform-origin:405px 7px"><polygon points="391,7 419,7 405,43" fill="#7FA8C9"/></g>
+  </svg>
+</div>
+
+<main class="wrap">
+
+  <!-- 1. 히어로 -->
+  <header class="hero">
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <span class="badge hand reveal">초대합니다</span>
+    <svg class="cap reveal" viewBox="0 0 64 48" aria-hidden="true">
+      <polygon points="32,4 62,18 32,32 2,18" fill="#2F5D50"/>
+      <path d="M16 26v10c0 4 7 8 16 8s16-4 16-8V26l-16 8z" fill="#3E7566"/>
+      <line x1="58" y1="20" x2="58" y2="38" stroke="#F2B95C" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="58" cy="40" r="3.2" fill="#F2B95C"/>
+    </svg>
+    <h1 class="reveal">
+      <span><b class="num" style="font-weight:700">제7회</b></span>
+      <span>동남유치원</span>
+      <span>졸업식</span>
+    </h1>
+    <div class="date-hl reveal"><span class="d">2026. 12. 30 (수)</span></div>
+    <div class="date-time reveal">오전 10시</div>
+  </header>
+
+  <!-- 2. 모시는 글 -->
+  <section aria-labelledby="t-letter">
+    <h2 class="sec-title reveal" id="t-letter">모시는 글</h2>
+    <div class="card letter reveal">
+      <p>한 걸음 한 걸음 씩씩하게 자라<br>어느새 유치원의 마지막 계절을 맞았습니다.</p>
+      <p>웃고 뛰놀며 함께한 소중한 시간이<br>아이들의 마음에 오래 남기를 바라며,</p>
+      <p>작은 졸업식을 마련했습니다.<br>바쁘시겠지만 꼭 오셔서<br>아이들의 첫 졸업을 함께 축하해 주세요.</p>
+      <p class="sign">동남유치원 교직원 일동</p>
+    </div>
+  </section>
+
+  <!-- 3. 일시·장소 -->
+  <section aria-labelledby="t-info">
+    <h2 class="sec-title reveal" id="t-info">일시 · 장소</h2>
+    <div class="info-list">
+      <div class="info reveal">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>
+        </div>
+        <div><small>날짜</small><b>2026년 12월 30일 수요일</b></div>
+      </div>
+      <div class="info reveal">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </div>
+        <div><small>시간</small><b>오전 10시</b></div>
+      </div>
+      <div class="info reveal">
+        <div class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        </div>
+        <div><small>장소</small><b>동남유치원 어울림터 (4층)</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 졸업식 순서 -->
+  <section aria-labelledby="t-order">
+    <h2 class="sec-title reveal" id="t-order">졸업식 순서</h2>
+    <div class="card reveal">
+      <ol class="timeline">
+        <li class="reveal" style="--i:0">
+          <span class="step" aria-hidden="true">1</span>
+          <h3>개식 · 국민의례</h3>
+        </li>
+        <li class="reveal" style="--i:1">
+          <span class="step" aria-hidden="true">2</span>
+          <h3>졸업증서 수여</h3>
+        </li>
+        <li class="reveal" style="--i:2">
+          <span class="step" aria-hidden="true">3</span>
+          <h3>원장선생님 말씀</h3>
+        </li>
+        <li class="reveal" style="--i:3">
+          <span class="step" aria-hidden="true">4</span>
+          <h3>졸업가 및 원가 제창 · 폐식</h3>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. 오시는 길 -->
+  <section aria-labelledby="t-way">
+    <h2 class="sec-title reveal" id="t-way">오시는 길</h2>
+    <div class="card reveal">
+      <ol class="way">
+        <li>유치원 <b style="font-weight:400;color:var(--pine)">정문</b>으로 들어오세요.</li>
+        <li>현관에서 안내 선생님을 만나 <b style="font-weight:400;color:var(--pine)">4층</b>으로 올라가세요.</li>
+        <li><b style="font-weight:400;color:var(--pine)">어울림터(강당)</b>에서 졸업식이 열립니다.</li>
+      </ol>
+
+      <div class="tip">
+        <strong><span aria-hidden="true">🚫</span> 주차 안내</strong>
+        <ul>
+          <li>유치원에는 <b>주차 공간이 없습니다.</b></li>
+          <li><b>대중교통 이용 및 도보</b>를 권장합니다.</li>
+          <li>인근 <b>토마토마트 주차장도 이용할 수 없습니다.</b></li>
+        </ul>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn-green" target="_blank" rel="noopener"
+           href="https://map.naver.com/p/search/%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EB%8F%99%EB%82%A8%EC%9C%A0%EC%B9%98%EC%9B%90">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 3 6-2.5v-13L15 7z"/><path d="M9 4v13M15 7v13"/></svg>
+          네이버 지도
+        </a>
+        <a class="btn btn-line" target="_blank" rel="noopener"
+           href="https://m.search.naver.com/search.naver?query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84+%EB%8F%99%EB%82%A8%EC%9C%A0%EC%B9%98%EC%9B%90+%EA%B8%B8%EC%B0%BE%EA%B8%B0">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>
+          길찾기
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 마무리 -->
+  <section class="closing" aria-labelledby="t-end">
+    <h2 class="sec-title reveal" id="t-end">감사합니다</h2>
+    <div class="card reveal">
+      <p class="thanks hand">함께해 주셔서 고맙습니다</p>
+      <p>아이들이 첫 졸업의 기쁨을<br>따뜻한 박수와 함께 기억할 수 있도록<br>그날 많이 축하해 주세요.</p>
+      <div class="btn-row">
+        <a class="btn btn-red" href="tel:0432839691">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          전화로 문의하기
+        </a>
+      </div>
+      <p class="tel-note">043-283-9691</p>
+    </div>
+  </section>
+
+  <footer>
+    <span class="hand">동남유치원</span>
+    제7회 졸업식 초대장
+  </footer>
+</main>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 스크롤 시 부드럽게 나타나기 */
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* 히어로 색종이 */
+  if (reduce) return;
+  var box = document.getElementById('confetti');
+  if (!box) return;
+  var colors = ['#E86A4F','#F2B95C','#7FA8C9','#2F5D50'];
+  var N = 16;
+  for (var i = 0; i < N; i++) {
+    var p = document.createElement('i');
+    var w = 7 + Math.random() * 7;
+    var h = Math.random() > .5 ? w : w * 1.7;
+    p.style.left = (Math.random() * 100) + '%';
+    p.style.width = w + 'px';
+    p.style.height = h + 'px';
+    p.style.background = colors[i % colors.length];
+    p.style.borderRadius = Math.random() > .6 ? '50%' : '2px';
+    p.style.animationDuration = (9 + Math.random() * 8) + 's';
+    p.style.animationDelay = (-Math.random() * 14) + 's';
+    p.style.setProperty('--dx', ((Math.random() - .5) * 90) + 'px');
+    p.style.setProperty('--rot', ((Math.random() > .5 ? 1 : -1) * (240 + Math.random() * 360)) + 'deg');
+    box.appendChild(p);
+  }
+})();
+</script>
+</body>
+</html>
